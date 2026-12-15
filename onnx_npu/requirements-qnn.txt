@@ -1,0 +1,30 @@
+# Native ARM64 Python 3.13 environment (.venv-qnn) for everything that runs:
+#   C:\path\to\arm64\python.exe -m venv .venv-qnn
+#   .venv-qnn\Scripts\python.exe -m pip install -r onnx_npu\requirements-qnn.txt
+# Versions used for the published measurements: onnxruntime 1.32, onnxruntime-qnn 2.8, torch 2.15 (CPU).
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# NPU / ONNX
+onnxruntime
+onnxruntime-qnn
+onnx
+numpy
+
+# gen_video.py (SSD-1B, text encoders, VAE run with ARM64 torch on the CPU)
+torch
+diffusers==0.34.0
+transformers>=4.46,<5
+accelerate
+sentencepiece
+einops
+protobuf
+safetensors
+huggingface_hub
+pillow
+
+# video I/O (bundled ffmpeg) - also used by postprocess.py, cat_haiku and shotkit
+imageio
+imageio-ffmpeg
+
+# optional: memory stats in llm/npu_llm.py
+psutil

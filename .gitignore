@@ -133,3 +133,6 @@ output/
 
 # ignore linting logs:
 repolinter_log.txt
+
+# native ARM64 environment for the Snapdragon NPU tools (onnx_npu/)
+.venv-qnn/

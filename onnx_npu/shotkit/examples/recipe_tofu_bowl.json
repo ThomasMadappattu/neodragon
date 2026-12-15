@@ -1,0 +1,18 @@
+{
+ "dish": "garlic ginger tofu bowl",
+ "system": "base_sauce_protein",
+ "slots": {"base": "rice", "sauce": "soy-ginger", "protein": "crispy tofu"},
+ "ingredients": ["1 cup rice", "200 g firm tofu", "2 tbsp soy sauce", "1 tsp grated ginger",
+                 "1 clove garlic", "1 tsp honey", "2 spring onions"],
+ "steps": [
+  {"say": "Rinse the rice, then cook it with the lid on.", "minutes": 12,
+   "broll": "a small pot of rice gently steaming on a stove"},
+  {"say": "Press the tofu dry, cube it, and fry until golden.", "minutes": 8,
+   "broll": "golden tofu cubes gently sizzling in a pan"},
+  {"say": "Whisk soy sauce, ginger, garlic and honey.", "card": "Whisk the sauce"},
+  {"say": "Rice in the bowl, tofu on top, sauce over everything, spring onions to finish.",
+   "card": "Build the bowl"}
+ ],
+ "swap": {"slot": "protein", "options": ["chicken", "paneer", "fried egg"]},
+ "tip": "Same three slots, a new dish every night."
+}

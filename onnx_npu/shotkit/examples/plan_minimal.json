@@ -1,0 +1,17 @@
+{
+ "title": "Shotkit test",
+ "style": "explainer",
+ "layout": "landscape",
+ "scenes": [
+  {"say": "This is a shotkit test video.",
+   "shot": {"type": "title", "title": "Shotkit", "subtitle": "plan to video"}},
+  {"say": "A plan is a list of scenes. Each scene has narration and one shot.",
+   "shot": {"type": "mermaid", "heading": "How it works",
+            "code": "flowchart LR\n  plan([\"plan.json\"]) --> tts[\"narration\"] --> shots[\"shots\"] --> mp4[[\"video.mp4\"]]",
+            "focus": [["plan"], ["tts"], ["shots"], ["mp4"]]},
+   "badge": "4 steps"},
+  {"say": "Shots can be titles, bullet lists, diagrams, your images, or Neodragon clips.",
+   "shot": {"type": "bullets", "heading": "Shot types",
+            "items": ["title", "bullets", "mermaid", "image", "broll (Neodragon)"]}}
+ ]
+}
